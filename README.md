@@ -1,7 +1,7 @@
 # 🧬 Rwb3n  
 
 **Tech Orchestrator. System Composer. Digital Agent Architect.**  
-_Designing self-evolving systems at the intersection of intelligence and elegance._
+_Designing systems intelligent systems for a elegant lifestyle._
 
 ---
 ## 📫 Get in Touch  
