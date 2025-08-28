@@ -1,4 +1,4 @@
-# 🧬 Rwb3n (rwb3n.eth)
+# 🧬 Rwb3n
 
 ---
 
@@ -15,8 +15,6 @@ I specialize in:
 
 ## 💼 Get in Touch
 
-- 💬 **DMs Open** → [Warpcast @rwb3n.eth](https://warpcast.com/rwb3n.eth)  
-- 🖥️ **Portfolio Site** → _(coming soon)_
 
 ---
 
