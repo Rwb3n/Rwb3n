@@ -5,6 +5,7 @@
 ## 📍 About Me
 
 I'm interested in **digital autonomy** and **agent choreography**. 
+Currently building Semantic Models for Large Language Models.
 
 ---
 
