@@ -9,11 +9,6 @@ Currently building Semantic Models for Large Language Models.
 
 ---
 
-## 💼 Get in Touch
-
-
----
-
 ## ⚡ Selected Projects
 
 - [`obsidian-mcp`](https://github.com/Rwb3n/obsidian-mcp) – A local MCP-style controller for Obsidian vaults **outdated, for now...**    
